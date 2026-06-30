@@ -1,0 +1,57 @@
+section button.menu-button {
+  position: fixed;
+  top: 70px;
+  left: 20px;
+  font-size: 2em;
+  color: #333;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1000;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+section button.menu-button-scrolled {
+  color: #777;
+}
+
+section button.menu-button.open {
+  transform: rotate(90deg);
+}
+
+section .nav-menu {
+  position: fixed;
+  top: 0;
+  left: -250px; /* hidden off-screen */
+  width: 200px;
+  height: 100vh;
+  z-index: 999;
+  background-color: rgb(255, 251, 244);
+
+  display: flex;
+  flex-direction: column;
+
+  margin-top: 0px;
+  padding-top: 100px;
+
+  transition: left 0.3s ease-in-out;
+
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.15);
+}
+
+section .nav-menu.open {
+  left: 0;
+  height: 100vh;
+}
+
+section .nav-menu a {
+  color: #333;
+  text-decoration: none;
+  font-size: 1.2em;
+  display: block;
+  align-self: flex-start;
+  padding: 5px 20px;
+  margin: 15px;
+}

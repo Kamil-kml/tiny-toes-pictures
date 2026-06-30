@@ -1,0 +1,26 @@
+.slider-image {
+  width: 100%;
+  height: 22vh;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+  border: 2px solid #ccc;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+  .slider-image {
+    height: 35vh;
+  }
+}
+
+/* Desktop */
+
+@media (min-width: 1200px) {
+  .slider-image {
+    height: 55vh;
+  }
+}
